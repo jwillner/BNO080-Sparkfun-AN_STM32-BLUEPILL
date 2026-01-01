@@ -12,7 +12,7 @@ Ausgegeben werden:
 
 ## 📷 Hardware-Setup
 
-![Hardware Setup](setup.jpg)
+![Hardware Setup](images/setup.jpg)
 
 **Verdrahtung:**
 
